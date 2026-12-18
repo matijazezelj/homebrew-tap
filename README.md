@@ -17,6 +17,8 @@ To remove the app, run `brew uninstall --cask matijazezelj/tap/quill`. This keep
 [Browser Picker](https://github.com/matijazezelj/browser-picker) routes links to browsers and profiles on Apple Silicon Macs running macOS 14 or later.
 
 ```sh
+brew tap matijazezelj/tap
+brew trust --cask matijazezelj/tap/browser-picker
 brew install --cask matijazezelj/tap/browser-picker
 ```
 
