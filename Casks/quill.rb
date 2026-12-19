@@ -1,6 +1,6 @@
 cask "quill" do
-  version "0.3.3"
-  sha256 "af268b5da5871bddf98bc4b9ffcc94a830b4825b41616d5b2080ea64506637c0"
+  version "0.3.3.1"
+  sha256 "436f1349abadb44a56b9691dda3c3c61e68e9637a93adea13c3a14a576117f4b"
 
   url "https://github.com/matijazezelj/quill/releases/download/v#{version}/quill-#{version}-macos-arm64.zip"
   name "quill"
