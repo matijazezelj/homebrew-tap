@@ -1,6 +1,6 @@
 cask "browser-picker" do
-  version "0.4.3"
-  sha256 "7f9fc825af2d3a490e7bdef5f8fbdd8e69975897330b698243468ae8805e91cf"
+  version "0.4.4"
+  sha256 "c9ce59d88446a963e19e70833c9aa3db1f73374877d18733d387b75de9c37b8e"
 
   url "https://github.com/matijazezelj/browser-picker/releases/download/v#{version}/Browser-Picker-#{version}-arm64.zip"
   name "Browser Picker"
